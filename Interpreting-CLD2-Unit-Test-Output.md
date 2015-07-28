@@ -1,5 +1,7 @@
 *A quick walk through the unit test detailed output.*
 
+*Last Updated: September 16, 2013*
+
 ##Interpreting CLD2 Unit Test Output
 Dick Sites 2013.07.28 (very slightly out of date WRT Sept 2013 unit test)
 
