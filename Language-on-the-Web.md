@@ -1,4 +1,5 @@
-# Language on the Web
+*Last Updated: July 28, 2013*
+
 How is language usage distributed across websites? Which sites have the most text? Which sites have pages nearly all in a single language? Which sites have pages containing mixtures of multiple languages? Which sites have single-language pages but in many different languages? What is the distribution of languages on pages from the Netherlands? Where can I find some Klingon text? How has language use on the web changed over the past 10 years?
 
 This note describes some charts containing answers to all of the above questions.
