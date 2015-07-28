@@ -1,3 +1,5 @@
+*Last Updated: August 7, 2013*
+
 CLD2 detects 175 language-script combinations in Unicode text. I wanted to make a nice chart showing all the languages, showing something about how statistically-close the various language are -- the detector has an easy time with languages that are quite distinct and a hard time distinguishing languages that are quite close.
 
 See the full writeup at  
